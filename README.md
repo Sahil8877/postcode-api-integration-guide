@@ -101,7 +101,3 @@ results = client.bulk_lookup(["G1 1XQ", "PA1 1AA", "rubbish"])
 
 - The tests check the client's logic against fake responses, not the live API. Run Step 1 to see real responses.
 - Postcodes.io's docs don't publish a rate limit or every response field, so the client is written defensively rather than to a documented number.
-
-## How this was built
-
-Built with AI assisted development using Claude Code. The design decisions above are the ones to question if you're reviewing it.
