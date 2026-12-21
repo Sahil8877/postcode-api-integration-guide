@@ -13,7 +13,7 @@ pip install -r requirements.txt
 
 python prefill.py "G1 1XQ"
 python prefill.py "G1 1XQ" "PA1 1AA" "not a postcode"
-python -m unittest -v
+pytest -v
 ```
 
 The tests use a fake HTTP session, so they run offline and take milliseconds.
